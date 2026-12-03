@@ -221,50 +221,43 @@ def run_recording():
 
     # Root raise 2
     Drive(800, 82)
-    Rotate(200, -15)
+    Rotate(200, -10)
     Drive(200, 3)
-    Rotate(200, 20)
+    Rotate(200, 15)
     
     # Spin arm to raise root
     RightAttachmentRotate(600, -600)
     Drive(800, -8)
     Rotate(400, -80)
-    #Drive(800, -82)
+
     # Do the back up
     Drive(800, -70)
-    # Root raise 1
-    """
-    # Drive to root
-    Drive(800, 84)
-    # Spin arm to raise root
-    RightAttachmentRotate(600, -1200)
-    # Back up into window
-    Drive(800, -8)
-    Rotate(500, -7)
-    # Do the back up
-    Drive(800, -63)
-    """
-    
-    
+
     # Window done
 
     # Drive to tree branch
     Drive(100, 14)
     Rotate(100, 70)
-    LeftAttachmentRotate(100, -170)
-    Drive(300, 9)
-    LeftAttachmentRotate(100, 90)
+    LeftAttachmentRotate(100, -140)
+    Drive(300, 7)
+    Rotate(100, -15)
+    LeftAttachmentRotate(100, -60)
+    LeftAttachmentRotate(50, 100)
+    Rotate(100, 10)
     Drive(300, -50)
     LeftAttachmentRotate(100, 120)
     Rotate(400, 90)
     Drive(300, -50)
-    Rotate(300, -20)
+    Rotate(300, -30)
+
     # Go to seeds
     Drive(200, 15)
     LeftAttachmentRotate(400, -250)
     Drive(200, -30)
+    LeftAttachmentRotate(400, 100)
 
     reset_motor_positions()
+    
     Stop()
 
 # 4. Safe Execution Wrapper
