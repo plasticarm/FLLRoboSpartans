@@ -221,7 +221,7 @@ def run_recording():
 
     # Root raise 2
     Drive(800, 82)
-    Rotate(200, -10)
+    Rotate(200, -9)
     Drive(200, 3)
     Rotate(200, 15)
     
@@ -237,22 +237,22 @@ def run_recording():
 
     # Drive to tree branch
     Drive(100, 14)
-    Rotate(100, 70)
-    LeftAttachmentRotate(100, -140)
+    Rotate(100, 67)
+    LeftAttachmentRotate(100, -180)
     Drive(300, 7)
-    Rotate(100, -15)
-    LeftAttachmentRotate(100, -60)
-    LeftAttachmentRotate(50, 100)
     Rotate(100, 10)
-    Drive(300, -50)
-    LeftAttachmentRotate(100, 120)
+    LeftAttachmentRotate(50, 150)
+    Drive(300, -10)
+    Rotate(100, -20)
+    Drive(200, -40)
+    LeftAttachmentRotate(100, 280)
     Rotate(400, 90)
-    Drive(300, -50)
-    Rotate(300, -30)
+    Drive(300, -40)
+    Rotate(300, -39)
 
     # Go to seeds
-    Drive(200, 15)
-    LeftAttachmentRotate(400, -250)
+    Drive(200, 10)
+    LeftAttachmentRotate(400, -300)
     Drive(200, -30)
     LeftAttachmentRotate(400, 100)
 
